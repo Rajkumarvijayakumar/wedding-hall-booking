@@ -1,0 +1,199 @@
+:root {
+  --ivory:#fdf8f2;
+  --gold:#c9a84c;
+  --deep:#1a1108;
+  --blush:#e8c4b8;
+  --muted:#7a6550;
+  --font-display:'Cormorant Garamond',serif;
+  --font-body:'Jost',sans-serif;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:var(--font-body);
+  background:var(--ivory);
+  color:var(--deep);
+}
+
+/* 🔥 NAVBAR */
+.dashboard-nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:25px 80px;
+  background:linear-gradient(135deg,var(--deep),#2b1c10);
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+/* BRAND */
+.brand{
+  font-family:var(--font-display);
+  font-size:24px;
+  color:white;
+}
+
+/* NAV LINKS */
+.nav-links{
+  display:flex;
+  gap:35px;
+}
+
+.nav-links a{
+  color:rgba(255,255,255,0.8);
+  text-decoration:none;
+  font-size:15px;
+  font-weight:500;
+  transition:0.3s;
+}
+
+/* 🔥 DEFAULT LINE */
+.nav-links a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:0;
+  width:100%;
+  height:2px;
+  background:rgba(255,255,255,0.2);
+  transition:0.3s;
+}
+
+/* 🔥 HOVER EFFECT */
+.nav-links a:hover{
+  color:var(--gold);
+}
+
+.nav-links a:hover::after{
+  background:var(--gold);
+}
+
+/* ACTIVE MENU */
+.nav-links a.active{
+  color:var(--gold);
+}
+
+.nav-links a.active::after{
+  background:var(--gold);
+}
+
+/* CONTAINER */
+.container{
+  padding:80px 60px;
+}
+
+/* TITLE */
+.title{
+  font-family:var(--font-display);
+  font-size:46px;
+  text-align:center;
+  margin-bottom:50px;
+  position:relative;
+}
+
+.title::after{
+  content:"";
+  width:70px;
+  height:3px;
+  background:var(--gold);
+  display:block;
+  margin:15px auto 0;
+}
+
+/* GRID */
+.card-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+/* CARD */
+.card{
+  background:#fff;
+  padding:30px;
+  border-radius:18px;
+  box-shadow:0 25px 70px rgba(26,17,8,0.08);
+  transition:0.4s;
+  position:relative;
+  overflow:hidden;
+}
+
+/* TOP BORDER */
+.card::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:5px;
+  background:linear-gradient(to right,var(--gold),var(--blush));
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+/* CARD CONTENT */
+.card h2{
+  font-family:var(--font-display);
+  font-size:24px;
+  margin-bottom:15px;
+}
+
+.card p{
+  font-size:15px;
+  color:var(--muted);
+  margin-bottom:10px;
+}
+
+/* NO DATA */
+.no-data{
+  max-width:800px;
+  margin:80px auto;
+  padding:60px;
+  text-align:center;
+  background:#fff;
+  border-radius:20px;
+  box-shadow:0 30px 80px rgba(26,17,8,0.08);
+}
+
+.no-data p{
+  font-size:20px;
+  color:var(--muted);
+}
+
+/* ANIMATION */
+.card{
+  opacity:0;
+  transform:translateY(40px);
+  animation:fadeUp 0.8s ease forwards;
+}
+
+.card:nth-child(1){animation-delay:0.1s;}
+.card:nth-child(2){animation-delay:0.2s;}
+.card:nth-child(3){animation-delay:0.3s;}
+.card:nth-child(4){animation-delay:0.4s;}
+.card:nth-child(5){animation-delay:0.5s;}
+
+@keyframes fadeUp{
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+.nav-links a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-6px;
+  width:0%;
+  height:2px;
+  background:#c9a84c;
+  transition:0.3s;
+}

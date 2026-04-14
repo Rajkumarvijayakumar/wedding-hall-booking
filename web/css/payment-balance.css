@@ -1,0 +1,141 @@
+:root {
+  --ivory:#fdf8f2;
+  --gold:#c9a84c;
+  --deep:#1a1108;
+  --blush:#e8c4b8;
+  --muted:#7a6550;
+  --card:#ffffff;
+  --font-display:'Cormorant Garamond',serif;
+  --font-body:'Jost',sans-serif;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:var(--font-body);
+  background:linear-gradient(135deg,var(--ivory),#f3ece4);
+  color:var(--deep);
+}
+
+/* 🔥 NAVBAR */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:18px 50px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:var(--deep);
+  z-index:1000;
+}
+
+nav div:first-child{
+  font-family:var(--font-display);
+  font-size:22px;
+  color:var(--ivory);
+}
+
+nav a{
+  color:rgba(253,248,242,0.7);
+  margin-left:25px;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:var(--gold);
+}
+
+/* 🔥 CENTER WRAPPER */
+body{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+  padding-top:100px;
+}
+
+/* 🔥 CARD */
+.card{
+  background:var(--card);
+  padding:45px 40px;
+  border-radius:20px;
+  width:380px;
+  text-align:center;
+  box-shadow:0 40px 90px rgba(26,17,8,0.15);
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+}
+
+/* 🔥 TITLE */
+.card h2{
+  font-family:var(--font-display);
+  font-size:30px;
+  margin-bottom:25px;
+}
+
+/* 🔥 TEXT */
+.card p{
+  margin:10px 0;
+  font-size:15px;
+  color:var(--muted);
+}
+
+.card b{
+  color:var(--deep);
+}
+
+/* 🔥 BALANCE HIGHLIGHT */
+.balance{
+  font-size:24px;
+  color:var(--gold);
+  font-weight:600;
+  margin-top:15px;
+}
+
+/* 🔥 BUTTON */
+button{
+  margin-top:25px;
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:30px;
+  background:var(--gold);
+  color:var(--deep);
+  font-size:16px;
+  cursor:pointer;
+  transition:0.4s;
+}
+
+button:hover{
+  background:var(--deep);
+  color:var(--ivory);
+}
+
+/* 🔥 SMALL EFFECT */
+.card::after{
+  content:"";
+  display:block;
+  width:60px;
+  height:2px;
+  background:var(--gold);
+  margin:20px auto 0;
+  opacity:0.5;
+}.nav-links a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-6px;
+  width:0%;
+  height:2px;
+  background:#c9a84c;
+  transition:0.3s;
+}

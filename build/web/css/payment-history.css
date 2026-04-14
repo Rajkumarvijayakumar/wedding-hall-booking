@@ -1,0 +1,222 @@
+:root {
+  --ivory:#fdf8f2;
+  --gold:#c9a84c;
+  --deep:#1a1108;
+  --blush:#e8c4b8;
+  --muted:#7a6550;
+  --font-display:'Cormorant Garamond',serif;
+  --font-body:'Jost',sans-serif;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:var(--font-body);
+  background:var(--ivory);
+  color:var(--deep);
+}
+
+/* NAV */
+.nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+  background:var(--deep);
+  color:var(--ivory);
+}
+
+.logo{
+  font-family:var(--font-display);
+  font-size:24px;
+}
+
+.menu a{
+  margin-left:25px;
+  text-decoration:none;
+  color:rgba(253,248,242,0.7);
+  transition:0.25s;
+}
+
+.menu a:hover{
+  color:var(--gold);
+}
+
+/* SECTION */
+.payment-section{
+  padding:60px;
+}
+
+/* TITLE */
+.title{
+  font-family:var(--font-display);
+  font-size:42px;
+  font-weight:300;
+  margin-bottom:30px;
+}
+
+/* TABLE BOX */
+.table-box{
+  background:#fff;
+  border-radius:18px;
+  padding:30px;
+  box-shadow:0 30px 80px rgba(26,17,8,0.08);
+  overflow-x:auto;
+}
+
+/* TABLE */
+.payment-table{
+  width:100%;
+  border-collapse:collapse;
+  text-align:left;
+}
+
+.payment-table thead{
+  background:var(--deep);
+  color:var(--ivory);
+}
+
+.payment-table th{
+  padding:16px;
+  font-weight:500;
+  font-size:14px;
+  letter-spacing:1px;
+}
+
+.payment-table td{
+  padding:16px;
+  border-bottom:1px solid #eee;
+  font-size:14px;
+  color:var(--muted);
+}
+
+/* ROW HOVER */
+.payment-table tbody tr:hover{
+  background:#faf7f2;
+}
+
+/* BUTTON */
+.pay-btn{
+  padding:8px 18px;
+  border:none;
+  border-radius:25px;
+  background:var(--gold);
+  color:var(--deep);
+  cursor:pointer;
+  font-weight:500;
+  transition:0.25s ease;
+}
+
+.pay-btn:hover{
+  background:var(--deep);
+  color:var(--ivory);
+}
+
+/* PAID TEXT */
+td span{
+  color:green;
+  font-weight:600;
+}
+
+/* NO DATA */
+.no-data{
+  text-align:center;
+  padding:30px;
+  color:var(--muted);
+}
+
+/* 🔥 FAST SCROLL ANIMATION */
+.reveal{
+  opacity:0;
+  transform:translateY(12px);
+  transition:0.2s ease-out;
+  will-change: transform, opacity;
+}
+
+.reveal.active{
+  opacity:1;
+  transform:translateY(1);
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+  .nav{
+    flex-direction:column;
+    gap:10px;
+    text-align:center;
+  }
+
+  .payment-section{
+    padding:30px 20px;
+  }
+
+  .title{
+    font-size:28px;
+  }
+
+  .payment-table th,
+  .payment-table td{
+    font-size:12px;
+    padding:10px;
+  }
+}
+/* 🔥 NAVBAR (USER SIDE SAME AS DASHBOARD) */
+.dashboard-nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+  background:linear-gradient(135deg,#1a1108,#2b1c10);
+  color:white;
+}
+
+/* LOGO */
+.brand{
+  font-family:'Cormorant Garamond',serif;
+  font-size:22px;
+}
+
+/* NAV LINKS */
+.nav-links a{
+  margin-left:25px;
+  color:rgba(255,255,255,0.7);
+  text-decoration:none;
+  position:relative;
+  font-family:'Jost',sans-serif;
+  font-size:14px;
+  transition:0.3s;
+}
+
+/* 🔥 GOLD LINE ANIMATION */
+.nav-links a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-6px;
+  width:0%;
+  height:2px;
+  background:#c9a84c;
+  transition:0.3s;
+}
+
+.nav-links a:hover::after{
+  width:100%;
+}
+
+.nav-links a:hover{
+  color:#c9a84c;
+}.nav-links a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-6px;
+  width:0%;
+  height:2px;
+  background:#c9a84c;
+  transition:0.3s;
+}

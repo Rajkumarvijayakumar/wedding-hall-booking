@@ -1,0 +1,205 @@
+:root {
+  --ivory:#fdf8f2;
+  --gold:#c9a84c;
+  --deep:#1a1108;
+  --blush:#e8c4b8;
+  --muted:#7a6550;
+  --font-display:'Cormorant Garamond',serif;
+  --font-body:'Jost',sans-serif;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:var(--font-body);
+  background:var(--ivory);
+  color:var(--deep);
+}
+
+/* NAVBAR */
+.main-nav{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 60px;
+  background:var(--deep);
+  color:var(--ivory);
+}
+
+.brand{
+  font-family:var(--font-display);
+  font-size:24px;
+}
+
+.links a{
+  margin-left:25px;
+  color:rgba(253,248,242,0.7);
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.links a:hover{
+  color:var(--gold);
+}
+
+/* BOOKING SECTION */
+.booking-section{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:80px 20px;
+}
+
+/* CARD */
+.booking-card{
+  width:100%;
+  max-width:600px;
+  background:#fff;
+  padding:50px;
+  border-radius:20px;
+  box-shadow:0 30px 80px rgba(26,17,8,0.1);
+  transition:0.4s;
+}
+
+.booking-card:hover{
+  transform:translateY(-6px);
+}
+
+/* TITLE */
+.title{
+  font-family:var(--font-display);
+  font-size:36px;
+  margin-bottom:30px;
+  text-align:center;
+}
+
+/* FORM */
+.form-group{
+  margin-bottom:20px;
+  display:flex;
+  flex-direction:column;
+}
+
+.form-group label{
+  margin-bottom:6px;
+  font-size:14px;
+  color:var(--muted);
+}
+
+.form-group input{
+  padding:12px 15px;
+  border-radius:10px;
+  border:1px solid #ddd;
+  font-size:14px;
+  transition:0.3s;
+}
+
+.form-group input:focus{
+  border-color:var(--gold);
+  outline:none;
+  box-shadow:0 0 0 2px rgba(201,168,76,0.2);
+}
+
+/* ERROR */
+.error{
+  color:red;
+  font-size:12px;
+  margin-top:4px;
+}
+
+/* BUTTON */
+.book-btn{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:30px;
+  background:var(--gold);
+  color:var(--deep);
+  font-size:16px;
+  cursor:pointer;
+  transition:0.4s;
+  margin-top:10px;
+}
+
+.book-btn:hover{
+  background:var(--deep);
+  color:var(--ivory);
+}
+
+/* REVEAL ANIMATION */
+.reveal{
+  opacity:0;
+  transform:translateY(40px);
+  transition:0.8s ease;
+}
+
+.reveal.active{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+  .main-nav{
+    padding:15px 20px;
+  }
+
+  .booking-card{
+    padding:30px 20px;
+  }
+
+  .title{
+    font-size:28px;
+  }
+
+}
+/* 🔥 NAVBAR (USER SIDE SAME AS DASHBOARD) */
+.dashboard-nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+  background:linear-gradient(135deg,#1a1108,#2b1c10);
+  color:white;
+}
+
+/* LOGO */
+.brand{
+  font-family:'Cormorant Garamond',serif;
+  font-size:22px;
+}
+
+/* NAV LINKS */
+.nav-links a{
+  margin-left:25px;
+  color:rgba(255,255,255,0.7);
+  text-decoration:none;
+  position:relative;
+  font-family:'Jost',sans-serif;
+  font-size:14px;
+  transition:0.3s;
+}
+
+/* 🔥 GOLD LINE ANIMATION */
+.nav-links a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-6px;
+  width:0%;
+  height:2px;
+  background:#c9a84c;
+  transition:0.3s;
+}
+
+.nav-links a:hover::after{
+  width:100%;
+}
+
+.nav-links a:hover{
+  color:#c9a84c;
+}

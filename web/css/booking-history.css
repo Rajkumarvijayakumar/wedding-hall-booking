@@ -1,0 +1,143 @@
+body {
+    margin: 0;
+    font-family: 'Jost', sans-serif;
+    background: #f6f6f6;
+}
+
+/* NAVBAR */
+.main-nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: #fff;
+    animation: slideDown 0.8s ease;
+}
+
+.brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+}
+
+.links a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #333;
+    transition: 0.3s;
+}
+
+.links a:hover {
+    color: #007bff;
+}
+
+/* TITLE */
+.title {
+    text-align: center;
+    margin: 40px 0;
+    font-family: 'Cormorant Garamond', serif;
+    animation: fadeIn 1s ease;
+}
+
+/* CARD */
+.table-card {
+    width: 85%;
+    margin: auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    animation: fadeUp 1s ease;
+}
+
+/* TABLE */
+.booking-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.booking-table th,
+.booking-table td {
+    padding: 14px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+/* ROW HOVER */
+.booking-table tbody tr {
+    transition: 0.3s;
+}
+
+.booking-table tbody tr:hover {
+    background: #f1f7ff;
+    transform: scale(1.01);
+}
+
+/* STATUS */
+.status {
+    padding: 5px 12px;
+    border-radius: 20px;
+    color: #fff;
+    font-size: 12px;
+}
+
+.pending { background: orange; }
+.approved { background: blue; }
+.completed { background: green; }
+
+/* BUTTON */
+.pay-btn {
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    background: #007bff;
+    color: white;
+    transition: 0.3s;
+}
+
+.pay-btn:hover {
+    background: #0056b3;
+}
+
+/* NO DATA */
+.no-data {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+.nav-links a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-6px;
+  width:0%;
+  height:2px;
+  background:#c9a84c;
+  transition:0.3s;
+}

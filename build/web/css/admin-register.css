@@ -1,0 +1,128 @@
+:root{
+    --gold:#C6A14A;
+    --deep:#1B1B1B;
+    --ivory:#F8F5EF;
+    --white:#ffffff;
+    --font-display:'Cormorant Garamond', serif;
+    --font-body:'Jost', sans-serif;
+}
+
+body{
+    margin:0;
+    font-family:var(--font-body);
+    background:var(--ivory);
+}
+
+.register-wrapper{
+    display:flex;
+    height:100vh;
+}
+
+.register-left{
+    flex:1;
+    background:url('../images/sample-hall.jpg') center/cover no-repeat;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.5);
+}
+
+.left-content{
+    position:relative;
+    color:white;
+    text-align:center;
+    max-width:400px;
+}
+
+.left-content h1{
+    font-family:var(--font-display);
+    font-size:48px;
+}
+
+.register-right{
+    flex:1;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:var(--ivory);
+}
+
+.register-card{
+    background:white;
+    padding:50px;
+    border-radius:20px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.1);
+    width:400px;
+}
+
+.brand{
+    text-align:center;
+    font-family:var(--font-display);
+    font-size:24px;
+    margin-bottom:10px;
+}
+
+.register-title{
+    text-align:center;
+    margin-bottom:30px;
+    font-family:var(--font-display);
+}
+
+.form-group{
+    margin-bottom:20px;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:8px;
+    font-size:14px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    border-radius:10px;
+    border:1px solid #ddd;
+}
+
+.register-btn{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:30px;
+    background:var(--gold);
+    color:white;
+    font-weight:500;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.register-btn:hover{
+    opacity:0.9;
+}
+
+.login-link{
+    text-align:center;
+    margin-top:15px;
+}
+
+.login-link a{
+    text-decoration:none;
+    color:var(--deep);
+}
+.nav-links a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-6px;
+  width:0%;
+  height:2px;
+  background:#c9a84c;
+  transition:0.3s;
+}

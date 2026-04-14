@@ -1,0 +1,144 @@
+:root {
+  --ivory:#fdf8f2;
+  --gold:#c9a84c;
+  --deep:#1a1108;
+  --blush:#e8c4b8;
+  --muted:#7a6550;
+  --font-display:'Cormorant Garamond',serif;
+  --font-body:'Jost',sans-serif;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:var(--font-body);
+  background:linear-gradient(135deg,var(--deep),#2b1c10);
+  color:var(--ivory);
+  min-height:100vh;
+}
+/* CARD */
+.success-card{
+  background:var(--ivory);
+  color:var(--deep);
+  padding:60px 50px;
+  border-radius:20px;
+  text-align:center;
+  width:400px;
+  box-shadow:0 40px 100px rgba(0,0,0,0.3);
+  animation:fadeIn 1s ease;
+}
+
+/* ICON */
+.success-icon{
+  font-size:60px;
+  color:var(--gold);
+  margin-bottom:20px;
+}
+
+/* TITLE */
+.success-card h2{
+  font-family:var(--font-display);
+  font-size:32px;
+  margin-bottom:15px;
+}
+
+/* TEXT */
+.success-text{
+  color:var(--muted);
+  margin-bottom:30px;
+}
+
+/* BUTTON */
+.home-btn{
+  padding:12px 30px;
+  border:none;
+  border-radius:30px;
+  background:var(--gold);
+  color:var(--deep);
+  text-decoration:none;
+  font-weight:500;
+  transition:0.4s;
+  display:inline-block;
+}
+
+.home-btn:hover{
+  background:var(--deep);
+  color:var(--ivory);
+}
+
+/* ANIMATION */
+@keyframes fadeIn{
+  from{
+    opacity:0;
+    transform:translateY(40px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+.center-box{
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+/* 🔥 NAVBAR (USER SIDE SAME AS DASHBOARD) */
+.dashboard-nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+  background:linear-gradient(135deg,#1a1108,#2b1c10);
+  color:white;
+}
+
+/* LOGO */
+.brand{
+  font-family:'Cormorant Garamond',serif;
+  font-size:22px;
+}
+
+/* NAV LINKS */
+.nav-links a{
+  margin-left:25px;
+  color:rgba(255,255,255,0.7);
+  text-decoration:none;
+  position:relative;
+  font-family:'Jost',sans-serif;
+  font-size:14px;
+  transition:0.3s;
+}
+
+/* 🔥 GOLD LINE ANIMATION */
+.nav-links a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-6px;
+  width:0%;
+  height:2px;
+  background:#c9a84c;
+  transition:0.3s;
+}
+
+.nav-links a:hover::after{
+  width:100%;
+}
+
+.nav-links a:hover{
+  color:#c9a84c;
+}.nav-links a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-6px;
+  width:0%;
+  height:2px;
+  background:#c9a84c;
+  transition:0.3s;
+}
